@@ -1,13 +1,25 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-  //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-  // to see how IntelliJ IDEA suggests fixing it.
-  IO.println(String.format("Hello and welcome!"));
+public class Main {
+    public static void main(String[] args) {
+        Product[] products = new Product[5];
 
-  for (int i = 1; i <= 5; i++) {
-    //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-    // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-    IO.println("i = " + i);
-  }
+        products[0] = new Product();
+        products[0].setName("Smartphone");
+        products[0].setCategory("Mobile");
+        products[0].setPrice(280000.0);
+
+        products[1] = new Product("Espresso Machine", "Appliances", 145000.0);
+        products[2] = new Product();
+        products[2].setName("Running Shoes");
+        products[2].setCategory("Sportswear");
+        products[2].setPrice(42000.0);
+        products[3] = new Product("Mechanical Keyboard", "Peripherals", 32000.0);
+        products[4] = new Product("Desk Lamp", "Lighting", 12500.0);
+
+        System.out.println("===== PRODUCT MANAGEMENT SYSTEM =====");
+        System.out.println();
+
+        for (int i = 0; i < products.length; i++) {
+            System.out.println(products[i].toString());
+        }
+    }
 }
